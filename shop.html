@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello World</title>
+  <style>
+    /* Background with Image + Overlay */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Arial', sans-serif;
+
+      background: linear-gradient(-45deg, rgba(0,0,0,0.6), rgba(50,50,50,0.6), rgba(0,0,0,0.6)), 
+                  url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1350&q=80');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      animation: bgMove 15s ease infinite;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Hello World Text */
+    h1 {
+      font-size: 5rem;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 0 0 20px rgba(255, 255, 255, 0.7), 0 0 40px rgba(0, 150, 255, 0.5);
+      animation: float 3s ease-in-out infinite;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* Visit to Contact text */
+    h2 {
+      font-size: 2rem;
+      color: #fff;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.6);
+    }
+
+    /* Social Icons Center */
+    .social-icons {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .social-icons a img {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .social-icons a img:hover {
+      transform: scale(1.2);
+      box-shadow: 0 0 25px rgba(255,255,255,0.8);
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello Freinds 🌍</h1>
+
+  <!-- Visit to Contact Text -->
+  <h2>Visit to Contact</h2>
+
+  <!-- Social Media Icons Center -->
+  <div class="social-icons">
+    <a href="https://www.instagram.com/aesthetic_manish_1" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+    </a>
+    <a href="https://wa.me/9310578112" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+    </a>
+  </div>
+</body>
+</html>
